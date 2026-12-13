@@ -1,0 +1,40 @@
+{
+	"name": "ncreighton/wp-ai-agent-bridge",
+	"description": "A provider-agnostic bridge between WordPress and AI agents: REST API, editor tools, blocks, shortcodes and WP-CLI commands.",
+	"type": "wordpress-plugin",
+	"license": "MIT",
+	"keywords": [
+		"wordpress",
+		"wordpress-plugin",
+		"ai",
+		"claude",
+		"anthropic",
+		"openai",
+		"embeddings"
+	],
+	"homepage": "https://github.com/ncreighton/wp-ai-agent-bridge-main",
+	"support": {
+		"issues": "https://github.com/ncreighton/wp-ai-agent-bridge-main/issues",
+		"source": "https://github.com/ncreighton/wp-ai-agent-bridge-main"
+	},
+	"require": {
+		"php": ">=7.4",
+		"ext-json": "*",
+		"ext-openssl": "*"
+	},
+	"require-dev": {
+		"squizlabs/php_codesniffer": "^3.7",
+		"wp-coding-standards/wpcs": "^3.0",
+		"phpcompatibility/phpcompatibility-wp": "^2.1"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	},
+	"scripts": {
+		"lint": "phpcs",
+		"lint:fix": "phpcbf",
+		"lint:php": "find . -name '*.php' -not -path './vendor/*' -print0 | xargs -0 -n1 php -l"
+	}
+}
