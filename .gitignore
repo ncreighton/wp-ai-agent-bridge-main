@@ -17,6 +17,10 @@
 /wp-*.php
 /xmlrpc.php
 
+# This repository *is* the plugin, so its main file has to be tracked even
+# though the WordPress core rule above matches /wp-*.php.
+!/wp-ai-agent-bridge.php
+
 # Configuration
 wp-config.php
 
@@ -46,3 +50,18 @@ wp-config.php
 # Note: If you wish to whitelist themes,
 # uncomment the next line
 #/wp-content/themes
+
+# Plugin development
+/vendor/
+/node_modules/
+composer.lock
+package-lock.json
+.phpcs.xml
+phpcs.xml
+.phpunit.result.cache
+
+# Editors
+.DS_Store
+.idea/
+.vscode/
+*.sublime-*
