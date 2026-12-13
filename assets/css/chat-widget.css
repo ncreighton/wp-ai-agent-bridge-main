@@ -1,0 +1,195 @@
+/**
+ * WP AI Agent Bridge — front-end chat and search styles.
+ *
+ * Deliberately low-specificity and colour-neutral so themes can override
+ * these rules without !important.
+ */
+
+.wpaiab-chat {
+	display: flex;
+	flex-direction: column;
+	border: 1px solid rgba( 0, 0, 0, 0.12 );
+	border-radius: 8px;
+	background: #fff;
+	color: inherit;
+	font-size: 0.95rem;
+	overflow: hidden;
+}
+
+.wpaiab-chat--inline {
+	max-width: 100%;
+	margin: 1.5em 0;
+}
+
+.wpaiab-chat--floating {
+	position: fixed;
+	right: 20px;
+	bottom: 84px;
+	z-index: 9999;
+	width: min( 360px, calc( 100vw - 40px ) );
+	max-height: min( 520px, calc( 100vh - 140px ) );
+	box-shadow: 0 8px 32px rgba( 0, 0, 0, 0.18 );
+}
+
+.wpaiab-chat__header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px 14px;
+	border-bottom: 1px solid rgba( 0, 0, 0, 0.1 );
+	font-weight: 600;
+}
+
+.wpaiab-chat__close {
+	border: 0;
+	background: none;
+	cursor: pointer;
+	font-size: 1.25rem;
+	line-height: 1;
+	padding: 0 4px;
+	color: inherit;
+}
+
+.wpaiab-chat__log {
+	flex: 1;
+	min-height: 120px;
+	max-height: 360px;
+	overflow-y: auto;
+	padding: 14px;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.wpaiab-chat__message {
+	padding: 8px 12px;
+	border-radius: 12px;
+	max-width: 85%;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+
+.wpaiab-chat__message--user {
+	align-self: flex-end;
+	background: #2271b1;
+	color: #fff;
+	border-bottom-right-radius: 2px;
+}
+
+.wpaiab-chat__message--assistant {
+	align-self: flex-start;
+	background: rgba( 0, 0, 0, 0.06 );
+	border-bottom-left-radius: 2px;
+}
+
+.wpaiab-chat__message.is-pending {
+	opacity: 0.6;
+	font-style: italic;
+}
+
+.wpaiab-chat__message.is-error {
+	background: #f7d8d8;
+	color: #8a1f11;
+	font-style: normal;
+}
+
+.wpaiab-chat__form {
+	display: flex;
+	gap: 8px;
+	padding: 10px;
+	border-top: 1px solid rgba( 0, 0, 0, 0.1 );
+}
+
+.wpaiab-chat__input {
+	flex: 1;
+	min-width: 0;
+	padding: 8px 10px;
+	border: 1px solid rgba( 0, 0, 0, 0.2 );
+	border-radius: 6px;
+	font: inherit;
+}
+
+.wpaiab-chat__send,
+.wpaiab-search__submit {
+	padding: 8px 14px;
+	border: 0;
+	border-radius: 6px;
+	background: #2271b1;
+	color: #fff;
+	font: inherit;
+	cursor: pointer;
+}
+
+.wpaiab-chat__send[disabled],
+.wpaiab-chat__input[disabled] {
+	opacity: 0.6;
+	cursor: not-allowed;
+}
+
+.wpaiab-chat-launcher {
+	position: fixed;
+	right: 20px;
+	bottom: 20px;
+	z-index: 9999;
+	padding: 12px 20px;
+	border: 0;
+	border-radius: 999px;
+	background: #2271b1;
+	color: #fff;
+	font: inherit;
+	cursor: pointer;
+	box-shadow: 0 4px 16px rgba( 0, 0, 0, 0.2 );
+}
+
+.wpaiab-search {
+	margin: 1.5em 0;
+}
+
+.wpaiab-search__form {
+	display: flex;
+	gap: 8px;
+}
+
+.wpaiab-search__input {
+	flex: 1;
+	min-width: 0;
+	padding: 8px 10px;
+	border: 1px solid rgba( 0, 0, 0, 0.2 );
+	border-radius: 6px;
+	font: inherit;
+}
+
+.wpaiab-search__list {
+	list-style: none;
+	margin: 1em 0 0;
+	padding: 0;
+}
+
+.wpaiab-search__list li {
+	margin-bottom: 1em;
+}
+
+.wpaiab-search__excerpt {
+	margin: 0.25em 0 0;
+	opacity: 0.8;
+	font-size: 0.9em;
+}
+
+.wpaiab-summary {
+	margin: 1.5em 0;
+	padding: 1em 1.25em;
+	border-left: 3px solid #2271b1;
+	background: rgba( 34, 113, 177, 0.05 );
+}
+
+.wpaiab-summary__heading {
+	margin-top: 0;
+	font-size: 1.1em;
+}
+
+@media ( prefers-reduced-motion: reduce ) {
+	.wpaiab-chat,
+	.wpaiab-chat-launcher {
+		transition: none;
+	}
+}

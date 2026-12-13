@@ -1,0 +1,18 @@
+/**
+ * WP AI Agent Bridge — block editor sidebar styles.
+ */
+
+.wpaiab-sidebar {
+	padding-bottom: 8px;
+}
+
+.wpaiab-sidebar__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 8px;
+}
+
+.wpaiab-sidebar .components-notice {
+	margin: 12px 0 0;
+}

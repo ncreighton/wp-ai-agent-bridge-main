@@ -1,0 +1,15 @@
+/**
+ * WP AI Agent Bridge — block styles.
+ *
+ * The blocks reuse the shortcode markup, so the shared rules live in
+ * chat-widget.css. This file only carries the editor placeholder tweaks.
+ */
+
+.wp-block[data-type^="wp-ai-agent-bridge/"] .components-placeholder {
+	min-height: 0;
+}
+
+.wp-block[data-type^="wp-ai-agent-bridge/"] .components-placeholder p {
+	margin: 0;
+	font-size: 13px;
+}

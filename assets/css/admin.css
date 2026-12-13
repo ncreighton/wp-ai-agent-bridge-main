@@ -1,0 +1,98 @@
+/**
+ * WP AI Agent Bridge — admin styles.
+ */
+
+.wpaiab-status {
+	max-width: none;
+	margin: 20px 0;
+	padding: 16px;
+}
+
+.wpaiab-status h2 {
+	margin-top: 0;
+}
+
+.wpaiab-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	background: #dcdcde;
+	color: #1d2327;
+	font-size: 12px;
+	line-height: 1.6;
+}
+
+.wpaiab-badge--ok {
+	background: #d5e5d5;
+	color: #14501a;
+}
+
+.wpaiab-badge--error {
+	background: #f7d8d8;
+	color: #8a1f11;
+}
+
+.wpaiab-test-result {
+	margin-left: 8px;
+	font-size: 12px;
+}
+
+.wpaiab-test-result.is-ok {
+	color: #14501a;
+}
+
+.wpaiab-test-result.is-error {
+	color: #8a1f11;
+}
+
+.wpaiab-clear {
+	display: inline-block;
+	margin-left: 10px;
+	font-size: 12px;
+}
+
+.wpaiab-log-error {
+	display: block;
+	margin-top: 4px;
+	color: #8a1f11;
+	font-size: 12px;
+	/* Long provider messages should not stretch the table. */
+	max-width: 40ch;
+	word-wrap: break-word;
+}
+
+.wpaiab-clear-logs {
+	margin-top: 20px;
+}
+
+.wpaiab-alt-status {
+	display: inline-block;
+	margin-left: 8px;
+	font-size: 12px;
+	max-width: 30ch;
+	vertical-align: middle;
+}
+
+.wpaiab-alt-status.is-ok {
+	color: #14501a;
+}
+
+.wpaiab-alt-status.is-error {
+	color: #8a1f11;
+}
+
+.wpaiab-metabox .spinner {
+	visibility: hidden;
+}
+
+.wpaiab-metabox .spinner.is-active {
+	visibility: visible;
+}
+
+.wpaiab-metabox .wpaiab-output {
+	margin-top: 8px;
+}
+
+#wpaiab-error {
+	color: #8a1f11;
+}
